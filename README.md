@@ -40,6 +40,30 @@ The provided script `setup_rfnm_sdrpp.sh` performs the following steps:
 
 ---
 
+## 🗺️ Architecture Diagram
+
+```mermaid
+flowchart TD
+    accTitle: Architecture of RFNM-SDRPP-SETUP
+    accDescr: The setup script builds both SDR++ input plugins. At runtime the native plugin uses librfnm directly, while the SoapySDR plugin reaches the same library through the soapy-rfnm driver.
+    app["SDR++"] --> native["rfnm_source"]
+    app --> generic["soapy_source"]
+    generic --> soapy["SoapySDR"]
+    soapy --> driver["soapy-rfnm"]
+    driver --> lib["librfnm"]
+    native --> lib
+    lib --> hw["RFNM hardware"]
+
+    classDef core fill:#23313a,stroke:#7193a7,color:#f4f7f8;
+    classDef output fill:#2b3035,stroke:#8b959e,color:#f4f7f8;
+    class native,generic,driver core;
+    class lib,hw output;
+```
+
+The setup script builds both SDR++ input plugins. At runtime the native plugin uses librfnm directly, while the SoapySDR plugin reaches the same library through the soapy-rfnm driver.
+
+---
+
 ## 🚀 Usage
 
 ### 1. Clone this repository
