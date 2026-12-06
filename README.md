@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/project-icon.svg" alt="RFNM-SDRPP-SETUP project icon" width="48"></p>
-<p align="center"><sub>Icon: <a href="https://fontawesome.com/">Font Awesome Free</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · color adapted</sub></p>
 
 <p align="center"><img src="assets/banner.svg" alt="RFNM SDR++ Setup" width="100%"></p>
 
